@@ -8,10 +8,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "republish: publish the latest tag again, after a failed release. next: tag what the commits call for. force: tag a patch even for ci or chore commits"
+        description: "next: tag what the commits call for. force: tag a patch even for ci or chore commits. republish: publish the latest tag again, after a failed release"
         type: choice
-        options: [republish, next, force]
-        default: republish
+        options: [next, force, republish]
+        default: next
 
 permissions:
   contents: write
